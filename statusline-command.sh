@@ -3,7 +3,7 @@
 # Install: add to ~/.claude/settings.json:
 #   "statusline": { "command": "bash ~/.claude-multi/statusline-command.sh" }
 
-CLAUDE_MULTI_DIR="${CLAUDE_MULTI_DIR:-$HOME/.claude-multi}"
+CLAUDE_MULTI_DIR="${CLAUDE_MULTI_DIR:-$HOME/.claude-power-user}"
 
 input=$(cat)
 j() { echo "$input" | jq -r "$1 // empty" 2>/dev/null; }

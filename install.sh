@@ -3,7 +3,7 @@
 # Usage: git clone <repo> && cd claude-multi && ./install.sh
 set -euo pipefail
 
-INSTALL_DIR="${CLAUDE_MULTI_DIR:-$HOME/.claude-multi}"
+INSTALL_DIR="${CLAUDE_MULTI_DIR:-$HOME/.claude-power-user}"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 echo "claude-multi installer"

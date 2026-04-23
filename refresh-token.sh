@@ -3,7 +3,7 @@
 # Usage: ./refresh-token.sh <account-name>
 set -euo pipefail
 
-CLAUDE_MULTI_DIR="${CLAUDE_MULTI_DIR:-$HOME/.claude-multi}"
+CLAUDE_MULTI_DIR="${CLAUDE_MULTI_DIR:-$HOME/.claude-power-user}"
 CLIENT_ID="9d1c250a-e61b-44d9-88ed-5944d1962f5e"
 TOKEN_URL="https://platform.claude.com/v1/oauth/token"
 

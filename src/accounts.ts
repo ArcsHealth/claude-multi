@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync, existsSync, copyFileSync, mkdirSync } from "fs";
 import { createHash } from "crypto";
 
-const BASE_DIR = process.env.CLAUDE_MULTI_DIR || `${process.env.HOME}/.claude-multi`;
+const BASE_DIR = process.env.CLAUDE_MULTI_DIR || `${process.env.HOME}/.claude-power-user`;
 const CONFIG_FILE = `${BASE_DIR}/config.json`;
 const ACTIVE_FILE = `${BASE_DIR}/.active-account`;
 

@@ -1,7 +1,7 @@
 import { Database } from "bun:sqlite";
 import { mkdirSync } from "fs";
 
-const BASE_DIR = process.env.CLAUDE_MULTI_DIR || `${process.env.HOME}/.claude-multi`;
+const BASE_DIR = process.env.CLAUDE_MULTI_DIR || `${process.env.HOME}/.claude-power-user`;
 const DB_PATH = `${BASE_DIR}/data/usage.db`;
 
 let _db: Database | null = null;

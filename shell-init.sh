@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # Source this in .zshrc/.bashrc:
-#   source ~/.claude-multi/shell-init.sh
+#   source ~/.claude-power-user/shell-init.sh
 #
 # Provides per-session Claude account selection via CLAUDE_CONFIG_DIR.
 # No global mutation — each terminal gets its own account.
 
-CLAUDE_MULTI_DIR="${CLAUDE_MULTI_DIR:-$HOME/.claude-multi}"
+CLAUDE_MULTI_DIR="${CLAUDE_MULTI_DIR:-$HOME/.claude-power-user}"
 export CLAUDE_MULTI_DIR
 
 # Sync a config dir's symlinks + credentials before launch

@@ -28,7 +28,7 @@ import {
 } from "fs";
 import { join } from "path";
 
-const BASE_DIR = process.env.CLAUDE_MULTI_DIR || `${process.env.HOME}/.claude-multi`;
+const BASE_DIR = process.env.CLAUDE_MULTI_DIR || `${process.env.HOME}/.claude-power-user`;
 const [cmd, ...args] = process.argv.slice(2);
 
 async function main() {
