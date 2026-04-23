@@ -1,0 +1,7 @@
+node_modules/
+data/
+config/
+*.db
+credentials-*.json
+.active-account
+config.json

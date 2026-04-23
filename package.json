@@ -1,0 +1,8 @@
+{
+  "name": "claude-multi",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "cli": "bun run src/cli.ts"
+  }
+}
